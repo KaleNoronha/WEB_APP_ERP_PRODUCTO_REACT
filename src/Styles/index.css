@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+/* Steam theme colors for Tailwind v4 */
+@theme {
+  --color-steam-blue: #1b2838;
+  --color-steam-blue-light: #2a475e;
+  --color-steam-blue-dark: #171a21;
+  --color-steam-accent: #66c0f4;
+  --color-steam-accent-light: #a4d7f5;
+  --color-steam-accent-dark: #4a9bc7;
+  --color-steam-green: #5c7e10;
+  --color-steam-green-light: #a4d007;
+  --color-steam-green-dark: #4a6a0a;
+  --color-steam-text: #c7d5e0;
+  --color-steam-text-muted: #8f98a0;
+}
+
+:root {
+  /* Steam-inspired palette */
+  --steam-blue: #1b2838;
+  --steam-blue-light: #2a475e;
+  --steam-blue-dark: #171a21;
+  --steam-accent: #66c0f4;
+  --steam-accent-light: #a4d7f5;
+  --steam-accent-dark: #4a9bc7;
+  --steam-green: #5c7e10;
+  --steam-green-light: #a4d007;
+  --steam-green-dark: #4a6a0a;
+  --success-green: #5c7e10;
+  --warning-yellow: #ffab00;
+  --error-red: #cd5c5c;
+  --neutral-100: #c7d5e0;
+  --neutral-200: #b8c7d5;
+  --neutral-300: #8f98a0;
+  --neutral-400: #67707b;
+  --neutral-500: #4e5761;
+  --neutral-600: #3d4450;
+  --neutral-700: #2a475e;
+  --neutral-800: #1b2838;
+  --neutral-900: #171a21;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scrollbar personalizado con tema Steam */
+.scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #66c0f4 #1b2838; /* thumb (steam-accent) / track (steam-blue) */
+}
+
+.scrollbar::-webkit-scrollbar { 
+  width: 12px; 
+  height: 12px;
+}
+
+.scrollbar::-webkit-scrollbar-track { 
+  background: #1b2838; /* steam-blue */
+  border-radius: 10px;
+}
+
+.scrollbar::-webkit-scrollbar-thumb {
+  background: #66c0f4; /* steam-accent */
+  border-radius: 10px;
+  border: 2px solid #1b2838; /* steam-blue */
+}
+
+.scrollbar::-webkit-scrollbar-thumb:hover { 
+  background: #4a9bc7; /* steam-accent-dark */
+}
+
+/* Scrollbar para áreas más oscuras */
+.scrollbar-dark {
+  scrollbar-width: thin;
+  scrollbar-color: #66c0f4 #171a21; /* thumb (steam-accent) / track (steam-blue-dark) */
+}
+
+.scrollbar-dark::-webkit-scrollbar { 
+  width: 12px; 
+  height: 12px;
+}
+
+.scrollbar-dark::-webkit-scrollbar-track { 
+  background: #171a21; /* steam-blue-dark */
+  border-radius: 10px;
+}
+
+.scrollbar-dark::-webkit-scrollbar-thumb {
+  background: #66c0f4; /* steam-accent */
+  border-radius: 10px;
+  border: 2px solid #171a21; /* steam-blue-dark */
+}
+
+.scrollbar-dark::-webkit-scrollbar-thumb:hover { 
+  background: #4a9bc7; /* steam-accent-dark */
+}
+
+/* Ocultar scrollbar completamente */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Scrollbar personalizado (estilo custom - legacy) */
+.scrollbar-custom::-webkit-scrollbar { width: 12px; }
+.scrollbar-custom::-webkit-scrollbar-track { background-color: #1b2838; }
+.scrollbar-custom::-webkit-scrollbar-thumb { 
+  background-color: #66c0f4; 
+  border-radius: 10px; 
+  border: 3px solid #1b2838; 
+}
+.scrollbar-custom::-webkit-scrollbar-thumb:hover { background-color: #4a9bc7; }

@@ -1,0 +1,9 @@
+export { default as ObjJust } from './ObjJust';
+export { default as RevDocs } from './RevDocs';
+export { default as AnalTec } from './AnalTec';
+export { default as DisTec } from './DisTec';
+export { default as EstCump } from './EstCump';
+export { default as RiesDep } from './RiesDep';
+export { default as DesgEst } from './DesgEst';
+export { default as RevAprob } from './RevAprob';
+export { default as DocsFinal } from './DocsFinal';
